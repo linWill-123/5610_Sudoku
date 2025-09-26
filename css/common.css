@@ -64,3 +64,15 @@ body {
   font-weight: 500;
   background-color: #f8f9fa;
 }
+
+/* Main content */
+.main-content {
+  margin-top: 80px;
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
