@@ -211,3 +211,34 @@ body {
 .game-btn.secondary:hover {
   background-color: #c2cad8;
 }
+
+/* Difficulty Buttons */
+.easy-btn {
+  background-color: #86eaa4;
+  color: #ffffff;
+}
+
+.easy-btn:hover {
+  background-color: #63b34d;
+  color: white;
+}
+
+.medium-btn {
+  background-color: #f0a017;
+  color: #ffffff;
+}
+
+.medium-btn:hover {
+  background-color: #cc7b08;
+  color: white;
+}
+
+.hard-btn {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
+
+.hard-btn:hover {
+  background-color: #cb6363;
+  color: white;
+}
