@@ -1,0 +1,21 @@
+.game-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.game-header {
+  margin-bottom: 3rem;
+}
+
+.game-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.difficulty-badge.easy {
+  background-color: #86eaa4;
+  color: #ffffff;
+}
