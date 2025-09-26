@@ -19,9 +19,11 @@
   }
 
   .sudoku-cell {
-    width: 45px;
-    height: 45px;
-    font-size: 1.1rem;
+    font-size: 0.9rem;
+  }
+
+  .sudoku-grid-9x9 {
+    max-width: 300px;
   }
 
   .game-controls {
@@ -37,12 +39,24 @@
 
 @media (max-width: 480px) {
   .sudoku-cell {
-    width: 40px;
-    height: 40px;
-    font-size: 1rem;
+    font-size: 0.8rem;
+  }
+
+  .sudoku-grid-9x9 {
+    max-width: 270px;
   }
 
   .game-title {
     font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .sudoku-grid-9x9 {
+    max-width: 250px;
+  }
+
+  .sudoku-cell {
+    font-size: 0.7rem;
   }
 }
