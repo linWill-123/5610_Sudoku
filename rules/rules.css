@@ -1,0 +1,44 @@
+.rule-section {
+  margin-bottom: 3rem;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.rule-section h2 {
+  border-bottom: 2px solid #8cb3cd;
+}
+
+.rule-item {
+  padding: 1rem;
+}
+
+.credits-section {
+  background: linear-gradient(135deg, #75c4f9 0%, #3d64e5 100%);
+  color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.contact-link {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 400;
+}
+
+.contact-link:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px);
+}
