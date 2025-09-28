@@ -273,3 +273,30 @@ body {
   background-color: rgba(255, 255, 255, 0.3);
   transform: translateY(-3px);
 }
+
+/* Add toggle headers */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 25px;
+  height: 3px;
+  background-color: #ecf0f1;
+  margin: 3px 0;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    display: none;
+    text-align: center;
+    transition: 0.3s;
+  }
+}
