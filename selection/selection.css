@@ -110,11 +110,6 @@
 }
 
 @media (max-width: 768px) {
-  .selector-tabs {
-    width: 100%;
-    max-width: 400px;
-  }
-
   .game-item {
     flex-direction: column;
     text-align: center;
