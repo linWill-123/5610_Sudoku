@@ -30,7 +30,7 @@
 .leaderboard-item {
   display: flex;
   align-items: center;
-  padding: 1rem;
+  padding: 1.75rem;
   border-radius: 8px;
   margin-bottom: 0.5rem;
   transition: all 0.3s ease;
@@ -107,4 +107,41 @@
 
 .leaderboard-item:nth-child(3) .player-info .username {
   color: #27ae60;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .leaderboard {
+    margin: 0 1rem;
+  }
+
+  .leaderboard-item {
+    padding: 0.75rem;
+  }
+
+  .rank {
+    min-width: 65px;
+  }
+
+  .rank-number {
+    font-size: 1rem;
+  }
+
+  .username {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.8rem;
+  }
+
+  .leaderboard-item:hover,
+  .achievement-item:hover {
+    transform: none;
+  }
 }
