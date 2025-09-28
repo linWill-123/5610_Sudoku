@@ -1,3 +1,15 @@
+.page-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+.rules-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
 .rule-section {
   margin-bottom: 3rem;
   background-color: white;
@@ -11,15 +23,6 @@
 
 .rule-item {
   padding: 1rem;
-}
-
-.credits-section {
-  background: linear-gradient(135deg, #75c4f9 0%, #3d64e5 100%);
-  color: white;
-  padding: 3rem;
-  border-radius: 12px;
-  text-align: center;
-  margin-top: 2rem;
 }
 
 .contact-links {
@@ -41,4 +44,25 @@
 .contact-link:hover {
   background-color: rgba(255, 255, 255, 0.3);
   transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .rule-section {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.8rem;
+  }
+
+  .rule-section h2 {
+    font-size: 1.5rem;
+  }
 }
