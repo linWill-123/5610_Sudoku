@@ -25,6 +25,16 @@
   padding: 1rem;
 }
 
+.credits-section {
+  background: linear-gradient(135deg, #75c4f9 0%, #3d64e5 100%);
+  color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
 .contact-links {
   display: flex;
   justify-content: center;
