@@ -120,6 +120,11 @@
   box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
 }
 
+.password-requirements {
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
 @media (max-width: 768px) {
   .login-container {
     padding: 1rem;
