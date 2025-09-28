@@ -57,6 +57,7 @@
   overflow: hidden;
   border: 1px solid #d1d5db;
   display: inline-flex;
+  margin-top: 2rem;
 }
 
 .difficulty-btn {
