@@ -72,3 +72,37 @@
   font-size: 0.9rem;
   color: #7f8c8d;
 }
+
+/* Use nth child to fit requirements */
+.leaderboard-item:first-child .rank-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #e74c3c;
+  margin-right: 1rem;
+}
+
+.leaderboard-item:nth-child(2) .rank-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f39c12;
+  margin-right: 1rem;
+}
+
+.leaderboard-item:nth-child(3) .rank-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #27ae60;
+  margin-right: 1rem;
+}
+
+.leaderboard-item:first-child .player-info .username {
+  color: #e74c3c;
+}
+
+.leaderboard-item:nth-child(2) .player-info .username {
+  color: #f39c12;
+}
+
+.leaderboard-item:nth-child(3) .player-info .username {
+  color: #27ae60;
+}
